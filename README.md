@@ -33,3 +33,9 @@ Run the import from the folder that contains the file (for example,
 - One program per file, named after the algorithm.
 - Each function has a docstring and inline comments explaining the logic.
 - Only the standard Python library is used — no extra packages to install.
+
+## Contributing
+
+This project is maintained for students of Milagres PU College, Kallianpur,
+Udupi. New contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md)
+for how to add a program, the code style, and the pull request checklist.
